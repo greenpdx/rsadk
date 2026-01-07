@@ -12,6 +12,17 @@ A feature-complete Rust-based AI agent framework inspired by Google's ADK, imple
 - **A2A Protocol Support**: Full JSON-RPC server for agent-to-agent communication
 - **CLI Interface**: Interactive REPL, single query, and server modes
 
+## Design Philosophy
+
+RSADK implements the principles outlined in Google Cloud's [Four Steps for Building Multi-Agent Systems](https://cloud.google.com/blog/topics/startups/four-steps-for-startups-to-build-multi-agent-systems):
+
+| Principle | RSADK Implementation |
+|-----------|---------------------|
+| **Foundation (ADK)** | Rust-native ADK with `LlmAgentBuilder` for composable agents |
+| **Hybrid Architecture** | Modular `Runner` orchestration with pluggable LLM providers |
+| **Tool-Based Execution** | Extensible `Tool` trait with `ToolRegistry` for state isolation |
+| **Agent Interoperability** | Full A2A Protocol support for multi-agent communication |
+
 ## Installation
 
 ### Prerequisites
